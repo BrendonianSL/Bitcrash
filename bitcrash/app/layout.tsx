@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { satoshi } from './fonts/page-fonts';
+import { Geist } from "next/font/google";
+import { cn } from "@/lib/utils";
+
+const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -11,7 +15,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${satoshi.variable} h-full antialiased bg-ui-dark-midground`}
+      className={cn("h-full", "antialiased", "bg-ui-dark-midground", satoshi.variable, "font-sans", geist.variable)}
     >
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
