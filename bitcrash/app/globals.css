@@ -1,15 +1,30 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --ui-light-background: "#FAF9F6";
+  --ui-light-midground: "#F2F0EB";
+  --ui-light-foreground: "##18181B";
+  --ui-light-border: "#E4E2DC";
+  --ui-dark-background: "#121214";
+  --ui-dark-midground: "#1A1A1E";
+  --ui-dark-foreground: "#F2F1EC";
+  --ui-dark-border: "#2A2A30";
+  --brand: #2b59ff;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-ui-light-background: var(--ui-light-background);
+  --color-ui-light-midground: var(--ui-light-midground);
+  --color-ui-light-foreground: var(--ui-light-foreground);
+  --color-ui-light-border: var(--ui-light-border);
+  --color-ui-dark-background: var(--ui-dark-background);
+  --color-ui-dark-midground: var(--ui-dark-midground);
+  --color-ui-dark-foreground: var(--ui-dark-foreground);
+  --color-ui-dark-border: var(--ui-dark-border);
+  --color-brand: var(--brand);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-satoshi: var(--font-satoshi);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -17,10 +32,4 @@
     --background: #0a0a0a;
     --foreground: #ededed;
   }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
 }
