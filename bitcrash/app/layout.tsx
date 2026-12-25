@@ -2,8 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { satoshi } from './fonts/page-fonts';
 import { cn } from "@/lib/utils";
-import { JournoContext, useJourno } from '@/state//journo-provider';
-import { useEffect } from 'react';
+import useJournoStore from '@/state/JournoStore/journo-store';
 
 export const metadata: Metadata = {
   title: "Journo",
@@ -11,25 +10,13 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
-  const { theme } = useJourno();
-
-  useEffect(() => {
-    const theme = localStorage.getItem('theme');
-
-    // Checks If Theme Is Stored.
-    if(theme) {
-
-    }
-  })
   return (
     <html
       lang="en"
       className={cn("h-full", "antialiased", "bg-ui-dark-midground", satoshi.variable, "font-sans")}
     >
       <body className="min-h-full flex flex-col">
-        <JournoContext.Provider value={{ theme: 'light' }}>
           {children}
-        </JournoContext.Provider>
       </body>
     </html>
   );

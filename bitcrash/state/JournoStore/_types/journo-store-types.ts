@@ -1,4 +1,4 @@
-export type Theme = 'light' | 'dark' | 'system';
+export type Theme = 'light' | 'dark';
 
 /** Interface Casting For The Zustand Store.  */
 export interface JournoStore {

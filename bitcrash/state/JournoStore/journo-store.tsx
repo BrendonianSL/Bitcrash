@@ -9,7 +9,7 @@ const useJournoStore = create<JournoStore>((set) => ({
      * Updates the active theme.
      * @param theme - The theme to switch to.
      */
-    setTheme: (theme: Theme) => set((state) => ({ theme: theme })),
+    setTheme: (theme: Theme) => set(() => ({ theme: theme })),
 }))
 
 export default useJournoStore;
