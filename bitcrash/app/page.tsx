@@ -1,10 +1,12 @@
-import FiltersBar from '@/components/FiltersBar';
+import Page from '../components/Page';
+import ReviewCard from '../components/GridItem/review-card'
+import ArticleCard from '../components/GridItem/article-card'
+import FiltersBar from '../components/FilterBar';
 
 export default function Home() {
   return (
-    <div className='w-full h-screen bg-ui-light-background'>
+    <Page>
       <FiltersBar />
-      <h1 className='font-satoshi text-white'>Satoshi</h1>
-    </div>
+    </Page>
   );
 }
